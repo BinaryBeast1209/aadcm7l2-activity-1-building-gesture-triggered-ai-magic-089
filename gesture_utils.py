@@ -1,0 +1,1 @@
+import numpy as np\nimport tensorflow as tf\nfrom tensorflow import keras\nfrom tensorflow.keras import layers\n\ndef load_model(model_path):\n    return tf.keras.models.load_model(model_path)\n\ndef get_gesture_data(model, gesture_name):\n    return model.predict(gesture_name)
